@@ -141,6 +141,7 @@ extension AppDelegate {
         SCContext.timeOffset = CMTimeMake(value: 0, timescale: 0)
         SCContext.isPaused = false
         SCContext.isResume = false
+        await MainActor.run { PopoverState.shared.isPaused = false }
         
         let audioOnly = SCContext.streamType == .systemaudio
         

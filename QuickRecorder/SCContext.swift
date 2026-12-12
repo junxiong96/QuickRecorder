@@ -447,6 +447,7 @@ class SCContext {
         }
         
         isPaused = false
+        DispatchQueue.main.async { PopoverState.shared.isPaused = false }
         hideMousePointer = false
         window = nil
         screen = nil
